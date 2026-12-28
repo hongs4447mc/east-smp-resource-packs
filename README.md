@@ -1,1 +1,0 @@
-# East SMP Resource Packs
